@@ -169,7 +169,7 @@ http://localhost:3000
 **Aishwarya Jamdar**
 
 * GitHub: https://github.com/aish-jamdar
-* LinkedIn: *Add your LinkedIn profile here*
+* LinkedIn: [Aishwarya Jamdar](https://www.linkedin.com/in/aishwarya-jamdar/)
 
 ---
 
